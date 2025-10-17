@@ -1,0 +1,50 @@
+body{
+    display: flex;
+    flex-direction: column;
+    font-family: 'segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-image:url(b.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: lightyellow;
+    padding: 20px;
+
+}
+
+/* ------------- Headline & Marquee -------------- */
+h1{
+      color: black;  /* Dark brown text */
+      font-size: 2em;
+      margin: 10px;
+}
+
+marquee {
+    margin-top: 10px;
+    transform: scale(1.1);
+}
+
+/* ------------ Iage Gallery -----------*/
+a img {
+      border: 4px solid grey;  /*Grey border around data  */
+      margin: 10px;
+}
+h1:hover{
+    background-color: beige;
+    color: 5px;
+    transform: scale(1.0);
+    }
+    .dance_cantainer{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding:20px;
+    }
+    .dance_img{
+        width: 150px;
+        height: 200px;
+        margin: 15px;
+    }
+    .dance_img:hover{
+        transform:scale(1.2) ;
